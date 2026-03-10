@@ -1,0 +1,62 @@
+body{
+font-family: Arial;
+background: linear-gradient(135deg,#141e30,#243b55);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.calculator{
+background:#1f2937;
+padding:25px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+text-align:center;
+}
+
+h2{
+color:white;
+margin-bottom:10px;
+}
+
+#display{
+width:100%;
+height:50px;
+font-size:22px;
+margin-bottom:15px;
+text-align:right;
+padding:10px;
+border:none;
+border-radius:6px;
+background:#111827;
+color:white;      /* This makes numbers white */
+caret-color:white; /* Cursor also white */
+}
+
+.buttons{
+display:grid;
+grid-template-columns:repeat(4,70px);
+gap:10px;
+}
+
+button{
+height:50px;
+font-size:18px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+background:#374151;
+color:white;
+transition:0.3s;
+}
+
+button:hover{
+background:#4b5563;
+transform:scale(1.05);
+}
+
+button:last-child{
+grid-column: span 2;
+background:#22c55e;
+}
